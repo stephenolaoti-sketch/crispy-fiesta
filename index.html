@@ -1,45 +1,293 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Stephen's Website</title>
-    <style>
-        body {
-            background: #101820;
-            color: white;
-            font-family: Arial;
-            text-align: center;
-            padding: 50px 20px;
-        }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-        h1 {
-            color: #35c46a;
-        }
+<title>Stephen | Personal Portfolio</title>
 
-        p {
-            font-size: 18px;
-        }
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
 
-        button {
-            background: #35c46a;
-            color: white;
-            padding: 12px 25px;
-            border: none;
-            border-radius: 8px;
-        }
-    </style>
+body {
+    background: #080d0b;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: #101a14;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    color: #39d98a;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 18px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #39d98a;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 60px 10%;
+}
+
+.hero h3 {
+    color: #39d98a;
+    margin-bottom: 20px;
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    font-size: clamp(40px, 8vw, 65px);
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #39d98a;
+}
+
+.hero p {
+    color: #b5c4ba;
+    max-width: 550px;
+    line-height: 1.9;
+}
+
+.button {
+    display: inline-block;
+    background: #39d98a;
+    color: #07130c;
+    padding: 14px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 25px;
+    width: fit-content;
+}
+
+.button:hover {
+    transform: translateY(-3px);
+    background: white;
+}
+
+section {
+    padding: 80px 10%;
+}
+
+.title {
+    font-size: 35px;
+    margin-bottom: 30px;
+}
+
+.title span {
+    color: #39d98a;
+}
+
+.about p {
+    color: #b5c4ba;
+    line-height: 2;
+    max-width: 750px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+}
+
+.card {
+    background: #111d16;
+    border: 1px solid #263b2e;
+    padding: 28px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    border-color: #39d98a;
+}
+
+.card h3 {
+    color: #39d98a;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #b5c4ba;
+    line-height: 1.7;
+}
+
+.contact {
+    text-align: center;
+    background: #101a14;
+}
+
+.contact p {
+    color: #b5c4ba;
+    line-height: 1.8;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #84968a;
+}
+
+@media(max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav a {
+        margin: 0 7px;
+        font-size: 12px;
+    }
+
+    section {
+        padding: 60px 7%;
+    }
+}
+</style>
 </head>
 
 <body>
 
-    <h1>Welcome to My Website</h1>
+<header>
+    <div class="logo">STEPHEN.</div>
 
-    <h2>I'm Stephen</h2>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
 
-    <p>Welcome to my personal website.</p>
+<div class="hero" id="home">
 
-    <p>I'm learning technology, coding and website development.</p>
+    <h3>WELCOME TO MY PORTFOLIO</h3>
 
-    <button>Explore More</button>
+    <h1>Hello, I'm <span>Stephen.</span></h1>
+
+    <p>
+        A creative mind exploring technology,
+        digital innovation and web development.
+        I'm learning, growing and turning ideas
+        into reality one project at a time.
+    </p>
+
+    <a href="#about" class="button">Explore My Journey</a>
+
+</div>
+
+<section class="about" id="about">
+
+    <h2 class="title">About <span>Me</span></h2>
+
+    <p>
+        My name is Stephen. I'm interested in technology,
+        creativity and digital development.
+
+        I'm currently exploring web development and learning
+        how to create useful and beautiful websites.
+
+        This portfolio represents my journey, my creativity
+        and the projects I will build as I continue learning.
+    </p>
+
+</section>
+
+<section id="skills">
+
+    <h2 class="title">My <span>Skills</span></h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>HTML</h3>
+            <p>Building the structure of modern websites.</p>
+        </div>
+
+        <div class="card">
+            <h3>CSS</h3>
+            <p>Creating beautiful website designs and layouts.</p>
+        </div>
+
+        <div class="card">
+            <h3>Creativity</h3>
+            <p>Turning ideas into interesting digital projects.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="projects">
+
+    <h2 class="title">My <span>Projects</span></h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Personal Website</h3>
+            <p>My first website built using HTML and CSS.</p>
+        </div>
+
+        <div class="card">
+            <h3>Future Projects</h3>
+            <p>More creative websites and digital projects coming soon.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="contact" id="contact">
+
+    <h2 class="title">Let's <span>Connect</span></h2>
+
+    <p>
+        Thanks for visiting my portfolio.
+        Follow my journey as I learn and build.
+    </p>
+
+    <a class="button"
+       href="https://github.com/stephenolaoti-sketch">
+       Visit My GitHub
+    </a>
+
+</section>
+
+<footer>
+    © 2026 Stephen. All Rights Reserved.
+</footer>
 
 </body>
 </html>
